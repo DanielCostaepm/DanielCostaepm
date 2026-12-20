@@ -7,11 +7,7 @@
 
 ---
 
-### 🚀 Projeto em destaque
 
-- **[MIND PI](https://github.com/MIND-PI)**: observabilidade industrial para monitoramento de CLPs
-
----
 
 ### 🛠 Tecnologias e Ferramentas
 
